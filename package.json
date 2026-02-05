@@ -22,7 +22,7 @@
     "jose": "^6.1.0",
     "lucide-react": "^0.542.0",
     "multer": "^2.0.2",
-    "next": "15.5.2",
+    "next": "15.5.9",
     "next-connect": "^1.0.0",
     "openai": "^5.19.1",
     "pdf-extraction": "^1.0.2",
